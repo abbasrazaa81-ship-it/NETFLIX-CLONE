@@ -1,0 +1,12 @@
+.main {
+  background: var(--bg);
+  min-height: 100vh;
+}
+
+.rows {
+  position: relative;
+  z-index: 2;
+  background: var(--bg);
+  padding-bottom: 5rem;
+  margin-top: -80px;
+}
